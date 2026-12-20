@@ -1,7 +1,7 @@
 namespace perf_flame;
 
 import std;
-import .internal.core;
+import .internal.perf_flame_core;
 
 struct FlameSummary {
     ok:            bool = false,
@@ -30,7 +30,7 @@ fn fold_stacks(stack_ids: const i64[:], weights: const i64[:]) -> FlameSummary {
         if sid <= 0 || w <= 0 {
             return FlameSummary { ok: false, rc: 1, .. };
         }
-        let found = core::find_id(uniq_id[..], ucount, sid);
+        let found = perf_flame_core::find_id(uniq_id[..], ucount, sid);
         if found >= 0 { uniq_w[found] += w; }
         else {
             uniq_id[ucount] = sid;

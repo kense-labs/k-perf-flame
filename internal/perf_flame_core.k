@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_flame_core;
 
 import std;
 
