@@ -1,6 +1,6 @@
 package {
     name = "perf_flame"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1183 K 火焰图聚合 (系统互操作 / 性能工程)"

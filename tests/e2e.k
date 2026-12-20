@@ -11,5 +11,8 @@ fn main() {
     let br = perf_flame::fold_stacks(ids[..], bad_w[..]);
     assert(!br.ok && br.rc == 1);
     assert(perf_flame::flame_diagnostic(br.rc) == "empty stack profile or invalid stack id/weight");
+    var emp: i64[>..] = [];
+    let e1 = perf_flame::fold_stacks(emp[..], emp[..]);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
