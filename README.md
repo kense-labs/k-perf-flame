@@ -1,6 +1,6 @@
 # k-perf-flame
 
-K1183 · 火焰图聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1183 · 火焰图聚合 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 火焰图折叠栈聚合器，合并相同调用栈 ID 的采样权重并识别最热点栈，拒绝空样本或非正权重。
 
@@ -11,7 +11,7 @@ K1183 · 火焰图聚合 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_flame;`：
 
 ```sh
-k add kense-labs/k-perf-flame --version "^0.1.0"
+k add kense-labs/k-perf-flame --version "^0.1.1"
 k lock
 k audit
 ```
